@@ -62,4 +62,4 @@ Note: UniProt contents change over time, so counts may differ slightly if you re
 
 ## Author
 
-Saranya Mutsuddi 
+Saranya Mutsuddi LinkedIn: [www.linkedin.com/in/saranya-mutsuddi05]
